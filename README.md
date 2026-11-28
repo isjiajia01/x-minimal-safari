@@ -7,6 +7,7 @@ X–Minimal is a Chrome extension that restyles x.com (formerly Twitter) in plac
 It runs only on X's own sites (x.com, pro.x.com and twitter.com), and it asks for one permission, `storage`, to remember your settings. It makes two kinds of request of its own, both to X: it fetches X's translation of a post when you press "translate", and it looks up matching people as you type in the palette (outside tune), using the same lookup X's own search box makes as you type. Dark and light work by setting X's own `night_mode` cookie in your browser. Apart from those requests to X, nothing leaves your browser. The [privacy policy](PRIVACY.md) has the details.
 
 Made by Cody Collier ([@codycollier](https://x.com/codycollier) on X) at [a90.com](https://a90.com). Not affiliated with X Corp.
+The Safari build and [SAFARI.md](SAFARI.md) are additions by [@isjiajia01](https://github.com/isjiajia01).
 
 X–Minimal is a personal project, built around how I use X. If it doesn't fit the way you use X, fork it and make it yours.
 
@@ -27,6 +28,12 @@ bun run build            # writes .output/chrome-mv3
 ```
 
 Open `chrome://extensions`, turn on Developer mode, click **Load unpacked**, and pick `.output/chrome-mv3`.
+
+### Safari (macOS)
+
+This repository also builds a Safari version: `./scripts/safari.sh --sign` wraps the
+bundle in a macOS app you can install and enable in Safari. See [SAFARI.md](SAFARI.md)
+for the build, install, performance, and uninstall notes.
 
 ## What it does
 

@@ -15,3 +15,7 @@ tests/drive.ts
 # the Chrome Web Store listing and its images: for the maintainer's dashboard, not the repo
 docs/store-listing.md
 docs/store/
+
+# the Safari build products
+build/
+safari-xcode/
